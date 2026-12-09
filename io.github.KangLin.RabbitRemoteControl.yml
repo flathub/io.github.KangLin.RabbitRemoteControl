@@ -340,7 +340,7 @@ modules:
       - type: git
         url: https://github.com/KangLin/RabbitCommon.git
         #tag: v2.3.3
-        commit: 97a4046ec6fee5ea2453560c19523d4fc0edc1ff
+        commit: 061fb00d0323d5860dcebea06830edb2a1d6193f
         disable-shallow-clone: true
     buildsystem: cmake-ninja
     builddir: true
@@ -366,7 +366,7 @@ modules:
       - type: git
         url: https://github.com/KangLin/RabbitRemoteControl.git
         #tag: v0.0.36
-        commit: 6575d303d712a4048525f1ebabe9e6ce436d7643
+        commit: be644d380d15ffaddbd5bf58d00a0a51fea270a8
         disable-shallow-clone: true
     buildsystem: cmake-ninja
     builddir: true
