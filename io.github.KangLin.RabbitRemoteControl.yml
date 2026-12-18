@@ -129,8 +129,8 @@ modules:
     disabled: true
     sources:
       - type: archive
-        url: https://github.com/curl/curl/releases/download/curl-8_16_0/curl-8.16.0.tar.xz
-        sha256: 40c8cddbcb6cc6251c03dea423a472a6cea4037be654ba5cf5dec6eb2d22ff1d
+        url: https://github.com/curl/curl/releases/download/curl-8_16_0/curl-8.24.0.tar.xz
+        sha256: fc2186817a3966cc99567da5d7284bcd5ed0538d654a634f666ebeeeebe4b174
     buildsystem: autotools
     config-opts:
       - --with-openssl
@@ -194,8 +194,8 @@ modules:
     disabled: false
     sources:
       - type: git
-        url: https://github.com/linux-pam/linux-pam.git
-        tag: v1.6.1
+        url: https://github.com/linux-pam/linux-pam/releases/download/v1.7.4/Linux-PAM-1.7.4.tar.xz
+        sha256: c343f85891c6fbdd039599612a63144a4c6ebc1b74cad7cfd1e49315d67c0ab2
     buildsystem: autotools
     config-opts:
       - --disable-doc
