@@ -140,7 +140,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/FreeRDP/FreeRDP.git
-        tag: 3.32.2
+        tag: 3.34.2
     buildsystem: cmake-ninja
     builddir: true
     config-opts:
@@ -366,7 +366,7 @@ modules:
       - type: git
         url: https://github.com/KangLin/RabbitRemoteControl.git
         #tag: v0.0.36
-        commit: 4a2405973b21b8f87d99d663d20771ef5271d1ec
+        commit: a950db8cd21d521651811cfcb1b6221e0d9a2ed1
         disable-shallow-clone: true
     buildsystem: cmake-ninja
     builddir: true
