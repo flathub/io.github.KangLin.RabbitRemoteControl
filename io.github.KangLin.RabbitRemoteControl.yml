@@ -115,7 +115,7 @@ modules:
     sources:
       - type: archive
         url: https://github.com/libfuse/libfuse/archive/refs/tags/fuse-3.18.3.tar.gz
-        sha256: bcd19582c5e30f7fe45dd86a5540e998590aa01903afc7ebcbeea6c8ac5421ee
+        sha256: a26f46edc8db4e2cbf1b46d36d3e18ea208871671e56434d9ceb8f7887a690d2
     buildsystem: meson
     builddir: true
     config-opts:
@@ -340,7 +340,7 @@ modules:
       - type: git
         url: https://github.com/KangLin/RabbitCommon.git
         #tag: v2.3.3
-        commit: 1457413d51860c7c81425b89e0cf9126fc13bd98
+        commit: e63d768b36e81576132250842b3bac3b86bed99e
         disable-shallow-clone: true
     buildsystem: cmake-ninja
     builddir: true
