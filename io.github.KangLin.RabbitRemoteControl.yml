@@ -196,9 +196,8 @@ modules:
       - type: git
         url: https://github.com/linux-pam/linux-pam.git
         tag: v1.7.4
-    buildsystem: autotools
-    config-opts:
-      - --disable-doc
+    buildsystem: meson
+    builddir: true
     post-install:
       - cp -r libpam/include/* $FLATPAK_DEST/include
 
