@@ -195,7 +195,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/linux-pam/linux-pam.git
-        tag: 1.7.4
+        tag: v1.7.4
     buildsystem: autotools
     config-opts:
       - --disable-doc
